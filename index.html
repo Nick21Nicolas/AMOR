@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa História de Amor</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d4a2b 100%);
+            color: #e8e8e8;
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(0, 0, 0, 0.7);
+            border: 2px solid #4a6741;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 50px rgba(74, 103, 65, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #4a6741;
+        }
+
+        .header h1 {
+            color: #6b9b63;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .header .subtitle {
+            color: #8fb88a;
+            font-size: 1.1em;
+            font-style: italic;
+        }
+
+        .love-letter {
+            text-align: justify;
+            font-size: 1.1em;
+            margin-bottom: 50px;
+            padding: 30px;
+            background: rgba(74, 103, 65, 0.1);
+            border-radius: 15px;
+            border-left: 4px solid #6b9b63;
+        }
+
+        .love-letter p {
+            margin-bottom: 15px;
+        }
+
+        .music-section {
+            background: rgba(26, 26, 26, 0.8);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            border: 2px solid #4a6741;
+        }
+
+        .music-title {
+            text-align: center;
+            color: #6b9b63;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .player-container {
+            background: rgba(107, 155, 99, 0.1);
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .player-container h3 {
+            color: #8fb88a;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        audio {
+            width: 100%;
+            max-width: 500px;
+            margin: 10px 0;
+            filter: sepia(100%) saturate(300%) brightness(70%) hue-rotate(70deg);
+        }
+
+        .music-explanation {
+            background: rgba(74, 103, 65, 0.15);
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 4px solid #6b9b63;
+            line-height: 1.8;
+        }
+
+        .music-explanation h4 {
+            color: #8fb88a;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        .music-explanation p {
+            color: #d4d4d4;
+            text-align: justify;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid #4a6741;
+        }
+
+        .signature {
+            font-size: 2.5em;
+            color: #6b9b63;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        .hearts {
+            font-size: 1.5em;
+            margin: 20px 0;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .love-letter {
+                font-size: 1em;
+                padding: 20px;
+            }
+
+            .music-title {
+                font-size: 1.5em;
+            }
+
+            .signature {
+                font-size: 2em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            .header h1 {
+                font-size: 1.6em;
+            }
+
+            .love-letter {
+                font-size: 0.95em;
+                padding: 15px;
+            }
+
+            .music-section {
+                padding: 20px;
+            }
+
+            .player-container {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💚 Nossa História de Amor Que Vai Continuar Alegrando Nossos Corações 💚</h1>
+            <div class="subtitle">Uma semana que mudou nossas vidas</div>
+        </div>
+
+        <div class="love-letter">
+            <p>É, meu amor, em uma semana a gente já está sonhando muito alto, e isso é maravilhoso. Sabe o que mais me impressiona? A conexão que tivemos foi simplesmente muito forte e sempre vai ser. Passaremos por muitas coisas juntos, vamos construir um relacionamento digno do Pai Celestial.</p>
+            
+            <p>Essa conexão foi tão forte que já nos chamamos um e o outro de amor, meu amor, minha linda, xuxu... é muito bom! Sentimos algo entre a gente muito forte, a gente já se ama. Eu tô doido pra te ver, pra nos apaixonarmos ainda mais.</p>
+            
+            <p>Sabe, na sexta você foi incrível me ajudando com meus problemas pessoais, e hoje eu te ajudando foi uma prova de amor. Vão vir várias provas de amor, e vamos passar juntos por mais coisas, independente da situação.</p>
+            
+            <p>Tô muito feliz, sério amor, por ter você do meu lado. Eu espero que você esteja gostando de conversar comigo, e eu te enchendo o saco o dia inteiro às vezes, só de manhã que você tem sossego nos três dias em que não levo o celular pra escola. Mas lá na escola fico pensando em ti toda hora, de como vc é PERFEITA, LINDA, MARAVILHOSA, e continue (você sabe).</p>
+            
+            <p>Minha linda, saiba que eu te amo tanto. Foi só uma semana de muitas semanas, meses, anos e da eternidade. E saiba que você pode contar comigo sempre. Eu posso estar em um dia horroroso, mas se você tiver algum problema, saiba que eu vou estar disposto a te ajudar.</p>
+            
+            <p><strong>Eu te amo, meu amor. Vamos eu e você, sempre…</strong></p>
+        </div>
+
+        <div class="music-section">
+            <div class="music-title">🎵 Nossa Música 🎵</div>
+            
+            <div class="player-container">
+                <h3>Levo Comigo - Restart</h3>
+                <audio controls>
+                    <source src="levo-comigo.mp3" type="audio/mpeg">
+                    Seu navegador não suporta o elemento de áudio.
+                </audio>
+                <p style="color: #8fb88a; font-size: 0.9em; margin-top: 10px;">
+                    Música escolhida pra representar nossos sentimentos.
+                </p>
+            </div>
+
+            <div class="music-explanation">
+                <h4>O que essa música significa para nós?</h4>
+                <p>
+                    "Levo Comigo" do Restart é aquela música perfeita que expressa exatamente o que estamos sentindo um pelo outro. Ela fala sobre carregar alguém especial no coração, e não importa onde que estamos ou o que estamos fazendo. É sobre aquela pessoa que nunca sai dos nossos pensamentos, que está presente em cada momento do dia. Quando ouço essa música, penso em você e em como você se tornou parte essencial da minha vida em tão pouco tempo. É exatamente assim que me sinto com você, meu amor.
+                </p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="signature">L + N = ❤️</div>
+            <div class="hearts">💚 ✨ 💚</div>
+        </div>
+    </div>
+</body>
+</html>
